@@ -1,0 +1,7 @@
+Write:
+1. The system shall allow staff and student to register vehicles.
+2. The system shall allow staff and student to request parking permits.
+3. The system shall allow staff and student to check available parking zones.
+4. The system shall allow staff and student to report parking issues.
+5. The system shall perform smoothly.
+6. The system shall be user-friendly and allow for quick parking experience.
