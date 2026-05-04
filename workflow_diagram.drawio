@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="msarmd4Zzi2p7veJ3SW9">
+    <mxGraphModel dx="1414" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-7" edge="1" parent="1" source="dsqshuY7VLJjAuC3_Raw-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dsqshuY7VLJjAuC3_Raw-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Vehicle registration" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-8" edge="1" parent="1" source="dsqshuY7VLJjAuC3_Raw-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dsqshuY7VLJjAuC3_Raw-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Permit request" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-9" edge="1" parent="1" source="dsqshuY7VLJjAuC3_Raw-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dsqshuY7VLJjAuC3_Raw-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Zone check" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-10" edge="1" parent="1" source="dsqshuY7VLJjAuC3_Raw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dsqshuY7VLJjAuC3_Raw-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;" value="Permit approval" vertex="1">
+          <mxGeometry height="70" width="120" x="370" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="dsqshuY7VLJjAuC3_Raw-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Parking validation" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="800" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
